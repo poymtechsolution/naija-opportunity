@@ -1,0 +1,14 @@
+name = "naija-opportunity"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "PUSH_KV"
+id = "<PUSH_KV_NAMESPACE_ID — set in Cloudflare, not in GitHub>"
+
+[triggers]
+crons = ["0 7 * * *"] # 08:00 Africa/Lagos daily
+
+# Secret required (set in Cloudflare, never in this file):
+#   VAPID_PRIVATE_JWK
