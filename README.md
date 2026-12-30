@@ -24,7 +24,7 @@ document checklist), deadline tracker, verification/scam checker + fraud report,
 (phone Web Push alerts + weekly digest; email/SMS/WhatsApp sending not connected — stated honestly on page),
 application progress dashboard (incl. Ready to Apply), submission portal preparer, free learning/resource centre,
 opportunity calendar.
-Verified listings only (10, checked 29 Dec 2026). Subcategories without a verified listing say
+Verified listings only (13, last checked 30 Dec 2026: Kaduna KADSUBEB teachers Jobs, ISEF 2027 Scholarship, GETAccelerated Cohort 5 Grants added; none expired). Subcategories without a verified listing say
 so honestly; never invent opportunities, statistics, testimonials or logos. Official links only. Never pay to apply.
 
 ## Honest limits (stated on the page)
@@ -62,7 +62,7 @@ Privacy/Terms/Disclaimer, export-my-data (JSON) and delete-all-my-data controls,
 canonical/OG/Twitter/JSON-LD SEO, PWA manifest + service worker (public content only,
 network-first), robots.txt + sitemap.xml routes, security headers
 (nosniff, frame, referrer, permissions), friendly 404.
-Tested: page JS + worker.js `node --check` OK; no duplicate IDs; 10 listings;
+Tested: page JS + worker.js `node --check` OK; no duplicate IDs; 13 listings;
 worker fetch harness: /, robots, sitemap, manifest, sw.js, logo = 200, unknown = 404,
 title + trust section + nosniff verified in served HTML. Not tested: real phone /
 WhatsApp in-app browser (ask Basheer for one phone check after deploy).
@@ -84,7 +84,7 @@ sections/manifest, warn Basheer before any Google prompt/code, then GitHub sync.
 Real Web Push (not just on-page reminders): Alerts panel → "Turn on phone
 notifications" → browser permission prompt (Allow) → PushManager subscription
 stored in Cloudflare KV namespace `naija-opportunity-push`
-(id `<PUSH_KV_NAMESPACE_ID — set in Cloudflare, not in GitHub>`, binding `PUSH_KV`). A test
+(id `<redacted-kv-namespace-id>`, binding `PUSH_KV`). A test
 notification is sent immediately; "Send test notification" and "Turn off"
 buttons appear once subscribed. Cron `0 7 * * *` UTC = 08:00 Africa/Lagos
 daily sends: new verified listings (compared with the seen-listings state in

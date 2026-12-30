@@ -323,7 +323,7 @@ footer a:hover{color:var(--gold)}
 <span><b>✓</b> <span id="statCount">— verified opportunities</span></span>
 <span><b>✓</b> 27 sections • <span id="statSub">— subcategories</span></span>
 <span><b>✓</b> Official links only</span>
-<span><b>✓</b> Checked 29 Dec 2026</span>
+<span><b>✓</b> Checked 30 Dec 2026</span>
 <span><b>✕</b> Never pay to apply</span></div>
 <p class="who">For students, graduates, employees, business owners, entrepreneurs, skilled workers, farmers, professionals, people with disabilities and unemployed Nigerians.</p>
 </section>
@@ -336,7 +336,7 @@ footer a:hover{color:var(--gold)}
 
 <p class="kicker">Hand-checked listings</p>
 <h2 id="opportunities">Featured opportunities</h2>
-<p class="sub">Only listings verified on the organisation's own page (or a trusted report naming the official portal) appear here, checked 29 Dec 2026. Always confirm on the official page; dates can change.</p>
+<p class="sub">Only listings verified on the organisation's own page (or a trusted report naming the official portal) appear here, checked 30 Dec 2026. Always confirm on the official page; dates can change.</p>
 <div class="filters" id="chips" role="group" aria-label="Filter opportunities"></div>
 <label for="sort">Sort</label>
 <select id="sort" onchange="render()" style="width:auto;max-width:100%">
@@ -351,7 +351,7 @@ footer a:hover{color:var(--gold)}
 <div class="empty" id="empty" hidden></div>
 
 <h2>Latest opportunities</h2>
-<p class="sub">The most recently checked verified listings, in the order they were checked on 29 Dec 2026.</p>
+<p class="sub">The most recently checked verified listings, in the order they were checked on 30 Dec 2026.</p>
 <div class="listbox" id="latestList"></div>
 
 <h2>Closing soon</h2>
@@ -576,6 +576,9 @@ Never pay to apply. Always confirm on the official page.</div></footer>
 
 <script>
 const DATA=[
+{t:"Kaduna State Classroom Teachers Recruitment 2026 — KADSUBEB",c:"Jobs",sec:[1],o:"Kaduna State Universal Basic Education Board (KADSUBEB)",d:"Classroom teacher roles in Kaduna State public basic education: Assistant Education Officer (GL 07), Education Officer II (GL 08) and Education Officer I (GL 09). Apply only on the official KADSUBEB portal and never pay anyone for a job.",who:"Graduate / job seeker",deadline:"2027-01-03",dl:"3 Jan 2027, 11:59 PM WAT",loc:"Kaduna State",get:"Teaching job (GL 07–09)",need:"Age 40 or below and computer literate. GL 07: NCE. GL 08: B.Ed. + NYSC discharge. GL 09: M.Ed. + NYSC discharge. TRCN certificate is an advantage",u:"https://portal.subeb.kdsg.gov.ng",hot:1,ck:"30 Dec 2026",k:"teacher teaching kaduna state government job nce bed med education"},
+{t:"ISEF 2027 Scholarship — 121 Places for Nigerian Students",c:"Scholarships",sec:[2,21],o:"Israel Ezeadiruo Foundation (ISEF)",d:"School-fee support for students facing financial hardship at Nigerian universities, polytechnics and colleges of education (state, federal and FCT). 121 places: 111 state/FCT places and 10 community places. Award amount not stated on the official page.",who:"Student",deadline:"2027-01-04",dl:"4 Jan 2027, 6:00 PM WAT",loc:"Nigeria (all states + FCT)",get:"School-fee support (amount not stated)",need:"Passport photo, government ID, admission letter, student ID, recent result, personal statement, reference letter, certificate of origin; proof of financial need for need-based applicants",u:"https://israelezefoundation.org/scholarships",hot:1,ck:"30 Dec 2026",k:"undergraduate polytechnic college student scholarship school fees indigent foundation"},
+{t:"GETAccelerated Cohort 5 — Deep-Tech Startup Programme",c:"Grants",sec:[3,9,11],o:"Grooming Endowment Trust (GET)",d:"For early-stage startups using scientific breakthroughs, advanced technologies and engineering innovation to solve socioeconomic and development challenges. The official page states ₦55 million in non-dilutive funding for the programme, with technical support and ecosystem partnerships.",who:"Business owner",deadline:"2027-01-17",dl:"17 Jan 2027 (closing time not stated)",loc:"Nigeria",get:"Share of ₦55m non-dilutive programme funding",need:"Early-stage deep-tech startup; confirm full eligibility on the official page before applying",u:"https://getgrantprogram.groomingendowment.org/acceleratedEvents",ck:"30 Dec 2026",k:"startup deep tech grant funding entrepreneur innovation accelerator"},
 {t:"NLNG Undergraduate Scholarship 2026/2027",c:"Scholarships",sec:[2,21],o:"Nigeria LNG Limited (NLNG)",d:"For full-time first-year students at federal or state universities. Free application, no agents. Award value not published on the official portal.",who:"Student",deadline:"2026-12-31",dl:"31 Dec 2026, 11:59 PM WAT",loc:"Nigeria",get:"Scholarship support",need:"5 O-Level credits incl. English & Maths (one sitting), UTME 200+, passport photo, admission letter, origin & birth certificates",u:"https://nlngscholarships.smapply.io/prog/ugss",hot:1,k:"undergraduate student university scholarship indigent"},
 {t:"Tony Elumelu Foundation Entrepreneurship Programme 2027",c:"Grants",sec:[3,9,13],o:"Tony Elumelu Foundation",d:"$5,000 non-refundable seed capital plus training and mentorship for African for-profit businesses and business ideas. Opens 1 January 2027 — prepare now.",who:"Business owner",deadline:"2027-03-01",dl:"Opens 1 Jan 2027 • Closes 1 Mar 2027, 11:59 PM WAT",loc:"Africa (incl. Nigeria)",get:"$5,000 seed capital",need:"18+, government ID with photo & date of birth (NIN slip not accepted), headshot, business details. One application only",u:"https://www.tefconnect.com/",soon:1,k:"startup small business youth women entrepreneur grant funding"},
 {t:"Mastercard Foundation Associates Program — 12-Month Paid Placement",c:"Internships",sec:[4,1,18],o:"Mastercard Foundation with Jobberman",d:"12-month paid work placement inside a real organisation, with monthly stipend, Prep2Soar training and mentorship. Two steps: programme form, then apply for a role.",who:"Young person (18–35)",deadline:"",dl:"Open — no closing date published",loc:"Nigeria + West Africa",get:"Monthly stipend (amount not published)",need:"Age 18–35, 0–2 years experience, CV. Check role requirements on the career site",u:"https://www.jobberman.com/mastercardfoundationprogram",k:"graduate internship paid placement youth job"},
@@ -637,7 +640,7 @@ function searchSub(text,n){$("q").value=text.replace(/ opportunities| programmes
 function tagSearch(t){$("q").value=t;cat="All";secFilter=0;chips();render();go("opportunities")}
 function card(x){const i=DATA.indexOf(x),n=daysLeft(x.deadline);
 return `<article class="card"><div class="cardtop"><div class="avatar" aria-hidden="true">${initials(x.o)}</div>
-<div><h3>${esc(x.t)}</h3><div class="org">${esc(x.o)}</div><span class="verified">✓ Official Source Linked • Source Checked 29 Dec 2026</span></div></div>
+<div><h3>${esc(x.t)}</h3><div class="org">${esc(x.o)}</div><span class="verified">✓ Official Source Linked • Source Checked ${x.ck||'29 Dec 2026'}</span></div></div>
 <div class="pills"><span class="pill">${esc(x.c)}</span><span class="pill free">Free to apply</span>
 ${x.loc?`<span class="pill">📍 ${esc(x.loc)}</span>`:""}${isRemote(x)?'<span class="pill">Remote / online</span>':""}
 ${x.get?`<span class="pill fund">${esc(x.get)}</span>`:""}
@@ -704,7 +707,7 @@ $("ded-"+k).innerHTML=list.length?`<div class="grid">${list.map(card).join("")}<
 function openModal(i){const x=DATA[i];
 $("modalBody").innerHTML=`<div class="cardtop"><div class="avatar" aria-hidden="true">${initials(x.o)}</div>
 <div><h3 id="modalTitle">${esc(x.t)}</h3><div class="org">${esc(x.o)} • ${esc(x.loc)}</div>
-<span class="verified">✓ Official Source Linked • Source Checked 29 Dec 2026 • Free to apply</span></div></div>
+<span class="verified">✓ Official Source Linked • Source Checked ${x.ck||'29 Dec 2026'} • Free to apply</span></div></div>
 <h4>Overview</h4><p>${esc(x.d)}</p>
 <h4>Benefits / what you get</h4><p>${esc(x.get)}</p>
 <h4>Eligibility</h4><p>Main group: ${esc(x.who)}. ${esc(x.need)}</p>
