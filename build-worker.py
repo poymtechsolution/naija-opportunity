@@ -33,7 +33,7 @@ for line in html_text.splitlines():
         assert start >= 0, f"listing field {field} missing: {line[:80]}"
         item[field], _ = json.JSONDecoder().raw_decode(line[start + len(field) + 1:])
     listings.append(item)
-assert len(listings) == 13, f"expected 13 verified listings, found {len(listings)}"
+assert len(listings) == 16, f"expected 16 verified listings, found {len(listings)}"
 push_code = (HERE / "push-server.js").read_text()
 service_worker = (HERE / "service-worker.js").read_text()
 assert b"<title>NaijaOpportunity" in html, "title guard failed"

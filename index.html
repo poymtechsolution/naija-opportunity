@@ -323,7 +323,7 @@ footer a:hover{color:var(--gold)}
 <span><b>✓</b> <span id="statCount">— verified opportunities</span></span>
 <span><b>✓</b> 27 sections • <span id="statSub">— subcategories</span></span>
 <span><b>✓</b> Official links only</span>
-<span><b>✓</b> Checked 30 Dec 2026</span>
+<span><b>✓</b> Checked 31 Dec 2026</span>
 <span><b>✕</b> Never pay to apply</span></div>
 <p class="who">For students, graduates, employees, business owners, entrepreneurs, skilled workers, farmers, professionals, people with disabilities and unemployed Nigerians.</p>
 </section>
@@ -336,7 +336,7 @@ footer a:hover{color:var(--gold)}
 
 <p class="kicker">Hand-checked listings</p>
 <h2 id="opportunities">Featured opportunities</h2>
-<p class="sub">Only listings verified on the organisation's own page (or a trusted report naming the official portal) appear here, checked 30 Dec 2026. Always confirm on the official page; dates can change.</p>
+<p class="sub">Only listings verified on the organisation's own page (or a trusted report naming the official portal) appear here, checked 31 Dec 2026. Always confirm on the official page; dates can change.</p>
 <div class="filters" id="chips" role="group" aria-label="Filter opportunities"></div>
 <label for="sort">Sort</label>
 <select id="sort" onchange="render()" style="width:auto;max-width:100%">
@@ -351,7 +351,7 @@ footer a:hover{color:var(--gold)}
 <div class="empty" id="empty" hidden></div>
 
 <h2>Latest opportunities</h2>
-<p class="sub">The most recently checked verified listings, in the order they were checked on 30 Dec 2026.</p>
+<p class="sub">The most recently checked verified listings, in the order they were checked on 31 Dec 2026.</p>
 <div class="listbox" id="latestList"></div>
 
 <h2>Closing soon</h2>
@@ -516,9 +516,9 @@ footer a:hover{color:var(--gold)}
 <button class="btn ghost small" onclick="go('saved')">Saved listings</button>
 <button class="btn ghost small" onclick="go('alerts')">Alert choices</button>
 <button class="btn ghost small" onclick="go('deadlines')">Deadline tracker</button></p>
-<h3 style="color:var(--navy)">Admin — local preview only</h3>
+<div id="adminPreview" hidden><h3 style="color:var(--navy)">Admin — local preview only</h3>
 <p class="sub">This is <b>not</b> a secure multi-user admin. It only shows opportunity submissions saved on <b>this device</b> through the submission portal, so they can be reviewed before official-source verification. Approving here does not publish anything.</p>
-<div id="adminList" class="result"></div></section>
+<div id="adminList" class="result"></div></div><script>if(location.hash==="#admin"){document.getElementById("adminPreview").hidden=false}</script></section>
 
 <p class="kicker">Trust &amp; safety</p>
 <h2 id="trust">How verification works</h2>
@@ -576,6 +576,9 @@ Never pay to apply. Always confirm on the official page.</div></footer>
 
 <script>
 const DATA=[
+{t:"Kestin Pondi Business Grant 2027 — Third Edition",c:"Grants",sec:[3,9],o:"Kestin Pondi Business Grant Initiative",d:"Non-repayable grant for established Nigerian businesses registered with the CAC for at least one year, selling goods or providing services. No equity taken and no application fee. The 2027 grant amount per business and number of businesses to be funded are to be announced on the official page. Beneficiaries announced 4 February 2027.",who:"Business owner",deadline:"2027-01-18",dl:"18 Jan 2027 (closing time not stated on official page)",loc:"Nigeria (all states)",get:"Non-repayable business grant (amount to be announced) + mentorship",need:"Age 18 or above, resident in Nigeria; business CAC-registered at least one year with verifiable physical address, run by you; not a previous-cycle beneficiary",u:"https://kestinpondigrant.com/",hot:1,ck:"31 Dec 2026",k:"business grant entrepreneur cac registered sme funding kestin pondi"},
+{t:"Queen Elizabeth Commonwealth Scholarships 2027/28 — Cycle 1",c:"Scholarships",sec:[2,12],o:"Association of Commonwealth Universities (ACU)",d:"Fully funded two-year master's degree at an ACU member university in a low or middle-income Commonwealth country (outside Nigeria). Only the courses listed on the official ACU page are eligible. Apply for the scholarship on myACU and separately for university admission. Never pay an agent.",who:"Student",deadline:"2027-01-13",dl:"13 Jan 2027, 3:00 PM UTC (4:00 PM WAT)",loc:"Commonwealth country outside Nigeria",get:"Full tuition, living allowance, return economy flights, arrival allowance",need:"Minimum 2:1 or equivalent at undergraduate level; choose a listed course; separate university admission application required",u:"https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships",hot:1,ck:"31 Dec 2026",k:"masters scholarship commonwealth fully funded abroad graduate acu queen elizabeth"},
+{t:"Federal University Oye-Ekiti (FUOYE) Teaching & Library Recruitment",c:"Jobs",sec:[1],o:"Federal University Oye-Ekiti (FUOYE)",d:"Vacant teaching and academic librarian positions across faculties including Nursing, Basic Medical Sciences, Pharmacy, Law, Agriculture, Engineering and Environmental Design. Internal and external candidates may apply. Camera and microphone must be enabled during application for self-verification. Apply only on the official FUOYE careers portal.",who:"Graduate / job seeker",deadline:"2027-01-12",dl:"Within 4 weeks of 15 Dec 2026 advert (about 12 Jan 2027 — confirm on portal)",loc:"Oye-Ekiti / Ikole-Ekiti, Ekiti State",get:"University teaching / librarian job (CONUASS 1–7)",need:"Qualification depends on rank: Graduate Assistant first degree 2:1 or above + NYSC, age 25 or below; higher ranks need Master's/PhD and publications — read the guideline for your post",u:"https://careers.fuoye.edu.ng/guidelines",hot:1,ck:"31 Dec 2026",k:"fuoye university lecturer teaching librarian ekiti federal government job academic"},
 {t:"Kaduna State Classroom Teachers Recruitment 2026 — KADSUBEB",c:"Jobs",sec:[1],o:"Kaduna State Universal Basic Education Board (KADSUBEB)",d:"Classroom teacher roles in Kaduna State public basic education: Assistant Education Officer (GL 07), Education Officer II (GL 08) and Education Officer I (GL 09). Apply only on the official KADSUBEB portal and never pay anyone for a job.",who:"Graduate / job seeker",deadline:"2027-01-03",dl:"3 Jan 2027, 11:59 PM WAT",loc:"Kaduna State",get:"Teaching job (GL 07–09)",need:"Age 40 or below and computer literate. GL 07: NCE. GL 08: B.Ed. + NYSC discharge. GL 09: M.Ed. + NYSC discharge. TRCN certificate is an advantage",u:"https://portal.subeb.kdsg.gov.ng",hot:1,ck:"30 Dec 2026",k:"teacher teaching kaduna state government job nce bed med education"},
 {t:"ISEF 2027 Scholarship — 121 Places for Nigerian Students",c:"Scholarships",sec:[2,21],o:"Israel Ezeadiruo Foundation (ISEF)",d:"School-fee support for students facing financial hardship at Nigerian universities, polytechnics and colleges of education (state, federal and FCT). 121 places: 111 state/FCT places and 10 community places. Award amount not stated on the official page.",who:"Student",deadline:"2027-01-04",dl:"4 Jan 2027, 6:00 PM WAT",loc:"Nigeria (all states + FCT)",get:"School-fee support (amount not stated)",need:"Passport photo, government ID, admission letter, student ID, recent result, personal statement, reference letter, certificate of origin; proof of financial need for need-based applicants",u:"https://israelezefoundation.org/scholarships",hot:1,ck:"30 Dec 2026",k:"undergraduate polytechnic college student scholarship school fees indigent foundation"},
 {t:"GETAccelerated Cohort 5 — Deep-Tech Startup Programme",c:"Grants",sec:[3,9,11],o:"Grooming Endowment Trust (GET)",d:"For early-stage startups using scientific breakthroughs, advanced technologies and engineering innovation to solve socioeconomic and development challenges. The official page states ₦55 million in non-dilutive funding for the programme, with technical support and ecosystem partnerships.",who:"Business owner",deadline:"2027-01-17",dl:"17 Jan 2027 (closing time not stated)",loc:"Nigeria",get:"Share of ₦55m non-dilutive programme funding",need:"Early-stage deep-tech startup; confirm full eligibility on the official page before applying",u:"https://getgrantprogram.groomingendowment.org/acceleratedEvents",ck:"30 Dec 2026",k:"startup deep tech grant funding entrepreneur innovation accelerator"},
