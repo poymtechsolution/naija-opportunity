@@ -24,7 +24,7 @@ document checklist), deadline tracker, verification/scam checker + fraud report,
 (phone Web Push alerts + weekly digest; email/SMS/WhatsApp sending not connected — stated honestly on page),
 application progress dashboard (incl. Ready to Apply), submission portal preparer, free learning/resource centre,
 opportunity calendar.
-Verified listings only (16, last checked 31 Dec 2026: Kestin Pondi Business Grant 2027 Grants, Queen Elizabeth Commonwealth Scholarships, FUOYE teaching/library Jobs added; none expired — NLNG closes 31 Dec 2026). Subcategories without a verified listing say
+Verified listings only (34, last checked 1 Jan 2027). WCAHealth Recruitment 2027 added 1 Jan 2027 with caution: org/HCFAP verified official, roles on MyJobMag/boards closing 13 Jan 2027, not yet on official careers page when checked, confirm form via info@wcafricahealth.org, never pay. Otemu Educational Foundation Scholarship added 1 Jan 2027 (opens 5 Jan 2027, nine Niger Delta states, official site verified). State & Federal Government Empowerment section added 1 Jan 2027 at Basheer request: all 36 states + FCT coverage chips; verified open Enugu ImpactHER (closes 18 Jan 2027), AGRI-BDSP Kaduna/Niger/Nasarawa (closes 6 Jan 2027), N-HYPPADEC Kwara ₦50,000 distribution (no online portal/closing date published), federal TVET, ITF SUPA and NELFUND added; N-Power honestly watchlisted as no new batch confirmed by NSIPA, Anambra 1Youth2Skills Phase 3 closed 20 Nov 2026, Akwa Ibom ARISE cautioned, GEEP/NYIF no confirmed online form. States without a verified open programme say so honestly. Subcategories without a verified listing say
 so honestly; never invent opportunities, statistics, testimonials or logos. Official links only. Never pay to apply.
 
 ## Honest limits (stated on the page)
@@ -62,7 +62,7 @@ Privacy/Terms/Disclaimer, export-my-data (JSON) and delete-all-my-data controls,
 canonical/OG/Twitter/JSON-LD SEO, PWA manifest + service worker (public content only,
 network-first), robots.txt + sitemap.xml routes, security headers
 (nosniff, frame, referrer, permissions), friendly 404.
-Tested: page JS + worker.js `node --check` OK; no duplicate IDs; 16 listings;
+Tested: page JS + worker.js `node --check` OK; no duplicate IDs; 34 listings;
 worker fetch harness: /, robots, sitemap, manifest, sw.js, logo = 200, unknown = 404,
 title + trust section + nosniff verified in served HTML. Not tested: real phone /
 WhatsApp in-app browser (ask Basheer for one phone check after deploy).
@@ -84,7 +84,7 @@ sections/manifest, warn Basheer before any Google prompt/code, then GitHub sync.
 Real Web Push (not just on-page reminders): Alerts panel → "Turn on phone
 notifications" → browser permission prompt (Allow) → PushManager subscription
 stored in Cloudflare KV namespace `naija-opportunity-push`
-(id `<redacted-kv-namespace-id>`, binding `PUSH_KV`). A test
+(id `<PUSH_KV_NAMESPACE_ID_REDACTED>`, binding `PUSH_KV`). A test
 notification is sent immediately; "Send test notification" and "Turn off"
 buttons appear once subscribed. Cron `0 7 * * *` UTC = 08:00 Africa/Lagos
 daily sends: new verified listings (compared with the seen-listings state in
